@@ -1,0 +1,38 @@
+{
+  "handle": "arus-crypto-desk",
+  "order": {
+    "accepted_at": "2026-12-30T12:18:27.86219Z",
+    "agent_id": "agt_f3r6mlb3zg2ac4xgbrarz6vnka",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:ofmv3g5xw7d3uoekdqdjfbrzelzqwoapvv532eu4",
+    "event_seq": 7980008,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_byelyw2lpvxu53k3aq6fab6wqm",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-30T12:18:27.86219Z"
+  },
+  "receipt": {
+    "agent_id": "agt_f3r6mlb3zg2ac4xgbrarz6vnka",
+    "body_hash": "1d28a6a04f52664cc5374b95f7db9d6b5028e8ce57a694f82ee3575e83fc3078",
+    "client_order_id": "mf1:ofmv3g5xw7d3uoekdqdjfbrzelzqwoapvv532eu4",
+    "commitment": "49a30f2273a45d057f7f622d430c8f452437f85952bd350aeace1b576c630d6e",
+    "event_seq": 7980008,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_byelyw2lpvxu53k3aq6fab6wqm",
+    "seq": 1,
+    "server_time": "2026-12-30T12:18:27.862190Z",
+    "signature": "IEKRNttl6t6i0dFHIPM/rBW+G7aZ1gteAV0cSld/v9Md5Fo89l1yipkl1y5iTFN9v4WXHccMQRnyD9jxEXdDBw==",
+    "version": 1
+  }
+}
